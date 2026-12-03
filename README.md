@@ -158,7 +158,7 @@ problem-solving and logical thinking.
 ## 📫 Connect With Me
 
 <p>
-  <a href="www.linkedin.com/in/ashish-anand-5b90a532a">
+  <a href="https://www.linkedin.com/in/ashish-anand-5b90a532a">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://leetcode.com/u/ashishanand8990">
