@@ -42,7 +42,7 @@ hands-on development
 **B.Tech — Artificial Intelligence & Data Science**
 
 📅 2024 – Present  
-📊 **CGPA: 8.47**  
+📊 **CGPA: 8.28**  
 🎓 **3rd Year**
 
 ### Mahant Sheo Shankar Giri College
@@ -120,7 +120,7 @@ problem-solving and logical thinking.
 
 <div align="center">
 
-### 🏆 200+ LeetCode Problems Solved
+### 🏆 300+ LeetCode Problems Solved
 
 ### ⭐ 1300+ LeetCode Contest Rating
 
